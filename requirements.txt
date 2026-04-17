@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+asyncpg
+sqlalchemy
+pydantic
+pandas
+python-dotenv
+aiohttp
+redis
